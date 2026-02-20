@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | IP Address Tracker</title>
+    <style></style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>IP Adress Tracker</h1>
+      <input
+        type="text"
+        placeholder="Search for any IP address or domain"
+        id="searchInput"
+      />
+      <button id="search">Search</button>
+      <div class="result">
+        <div>
+          <span>IP ADDRESS</span>
+          <h1 id="resIp"></h1>
+        </div>
+        <div>
+          <span>LOCATIONS</span>
+          <h1 id="resLoc"></h1>
+        </div>
+        <div>
+          <span>TIMEZONE</span>
+          <h1 id="resTime"></h1>
+        </div>
+        <div>
+          <span>ISP</span>
+          <h1 id="resIsp"></h1>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js">
+    // async function addNewSmth() {
+    //   const promise = await fetch(`./data.json`);
+    //   const data = await promise.json();
+    //   console.log(data);
+    // }
+    // addNewSmth();
+  </script>
+</html>

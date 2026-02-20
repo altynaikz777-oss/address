@@ -1,0 +1,132 @@
+[
+  {
+    "ip": "192.212.174.101",
+    "location": {
+      "country": "US",
+      "region": "California",
+      "city": "Brooklyn",
+      "lat": 34.05223,
+      "lng": -118.24368,
+      "postalCode": "11201",
+      "timezone": "-05:00"
+    },
+    "isp": "SpaceX Starlink"
+  },
+  {
+    "ip": "8.8.8.8",
+    "location": {
+      "country": "US",
+      "region": "California",
+      "city": "Mountain View",
+      "lat": 37.38605,
+      "lng": -122.08385,
+      "postalCode": "94035",
+      "timezone": "-08:00"
+    },
+    "isp": "Google LLC"
+  },
+  {
+    "ip": "95.161.224.0",
+    "location": {
+      "country": "KZ",
+      "region": "Almaty",
+      "city": "Almaty",
+      "lat": 43.2567,
+      "lng": 76.9286,
+      "postalCode": "050000",
+      "timezone": "+05:00"
+    },
+    "isp": "Kazakhtelecom"
+  },
+  {
+    "ip": "2.17.160.0",
+    "location": {
+      "country": "GB",
+      "region": "England",
+      "city": "London",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "postalCode": "EC1A",
+      "timezone": "+00:00"
+    },
+    "isp": "British Telecommunications"
+  },
+  {
+    "ip": "1.1.1.1",
+    "location": {
+      "country": "AU",
+      "region": "New South Wales",
+      "city": "Sydney",
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "postalCode": "2000",
+      "timezone": "+11:00"
+    },
+    "isp": "Cloudflare, Inc."
+  },
+  {
+    "ip": "176.58.123.45",
+    "location": {
+      "country": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "postalCode": "75001",
+      "timezone": "+01:00"
+    },
+    "isp": "Linode, LLC"
+  },
+  {
+    "ip": "153.120.0.1",
+    "location": {
+      "country": "JP",
+      "region": "Tokyo",
+      "city": "Shinjuku",
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "postalCode": "160-0023",
+      "timezone": "+09:00"
+    },
+    "isp": "NTT Communications"
+  },
+  {
+    "ip": "177.126.180.1",
+    "location": {
+      "country": "BR",
+      "region": "São Paulo",
+      "city": "São Paulo",
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "postalCode": "01001-000",
+      "timezone": "-03:00"
+    },
+    "isp": "Telefônica Brasil S.A."
+  },
+  {
+    "ip": "94.54.0.1",
+    "location": {
+      "country": "TR",
+      "region": "Istanbul",
+      "city": "Istanbul",
+      "lat": 41.0082,
+      "lng": 28.9784,
+      "postalCode": "34000",
+      "timezone": "+03:00"
+    },
+    "isp": "Türk Telekom"
+  },
+  {
+    "ip": "202.144.0.1",
+    "location": {
+      "country": "KR",
+      "region": "Seoul",
+      "city": "Seoul",
+      "lat": 37.5665,
+      "lng": 126.978,
+      "postalCode": "03141",
+      "timezone": "+09:00"
+    },
+    "isp": "SK Broadband"
+  }
+]
